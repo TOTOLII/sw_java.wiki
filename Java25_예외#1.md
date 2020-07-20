@@ -17,3 +17,19 @@
      finally   
      try ~ catch를 이용할 경우 finally를 사용할 수 있는데,
      finally를 사용하면 try와 catch문의 영향 없이 무조건 실행 된다.   
+     
+  2. throws    
+     예외를 발생시킨 호출 쪽으로 예외를 던져버리는 방식.   
+    
+  * 예외에 관해서.   
+    예외(Exception)의 종류는 아주 많다.   
+    모든 예외를 습득할 필요는 없다.    
+   
+  * 많이 보게되는 예외구문    
+    1. ArrayIndexOutOfBoundsException : 배열 사용시 존재하지 않는 index값을 호출하면 발생한다.    
+    2. NullPointerException : 존재하지 않는 객체를 가리킬 떄 발생한다.    
+    3. NumberFormatException : 문자를 숫자로 처리할때 발생.    
+      
+  * DB관련 예외구문    
+    1. ClassNotFoundException : 드라이브 이름을 찾지 못했을 때.      
+    2. SQLException : db url, id, pw가 올바르지 않을 때.     
