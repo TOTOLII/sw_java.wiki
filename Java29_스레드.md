@@ -27,4 +27,17 @@
   ``` public void run() // run 메소드를 만들어 실행 해야 할 작업들을 구현한다.   ```        
        
 * 멀티스레드 문법   
-  객체 1개, 스레드 n개
+  객체 1개, 스레드 n개      
+  Multi_Main, Multi_Thread 코드 참조.    
+      
+  객체 1개, 스레드 1개    
+  Multi_Main2, Multi_Thread2 코드 참조.    
+     
+* synchronized     
+  하나의 객체에 n개의 스레드가 진행될 경우,    
+  인스턴스 변수를 스레드에서 공유하게 되어,       
+  값에 영향을 미친다.    
+  이때 사용할수 있는것이 synchronized이다.      
+  synchronized는 먼저 수행되는 스레이드의     
+  모든 작업이 끝날때 까지 다른 스레드는 대기한다.    
+         
